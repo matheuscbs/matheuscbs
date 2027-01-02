@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Matheus Cardoso's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 2, Total Commits  : 27554, Total PRs: 5766, Total Issues: 924, Contributed to (last year): 36</desc>
+        <desc id="descId">Total Stars Earned: 2, Total Commits  : 27558, Total PRs: 5768, Total Issues: 924, Contributed to (last year): 36</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 89.28030426395125;
+        stroke-dashoffset: 89.2803042633627;
       }
     }
   
